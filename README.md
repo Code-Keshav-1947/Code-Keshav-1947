@@ -7,8 +7,8 @@ I am a passionate developer and open-source contributor focused on building secu
 
 ### 🚀 About Me
 
-- 🏢 **Organization:** Code Finery Productions
-- 📍 **Location:** Linares, Nuevo León, México
+- 🏢 **Self - Employed**
+- 📍 **Location:** Baghpat, Uttar- Pradesh, India
 - ⚡ **Focus:** Combining development power with cybersecurity to build safe, scalable software.
 
 ---
@@ -16,18 +16,18 @@ I am a passionate developer and open-source contributor focused on building secu
 ### 🛠️ Tech Stack & Skills
 
 #### 🌐 Web Development (Backend & Frontend)
-- **Frameworks:** Django, Flask
+- **Frameworks:** Django, Flask, Django Rest Frame work
 - **Core Languages:** Python, JavaScript, HTML5, CSS3
 
 #### 📱 Mobile Development
-- **Platform:** Android Development (Java / Kotlin)
+- **Platform:** Android Development (Kotlin + JetPack Compose)
 
 #### 🛡️ Cybersecurity
 - **Specialty:** Ethical Hacking, Web Application Security, Penetration Testing
 
 #### 🔧 Tools & Devops
 - **Version Control:** Git, GitHub
-- **Deployment:** Vercel, GitHub Pages
+- **Deployment:** Netlify, AWS, Azure, Render, Railway ..
 
 ---
 
@@ -42,6 +42,5 @@ I utilize my hacking skills strictly for defensive purposes, including:
 
 ### 🤝 Connect with Me
 
-- 🌐 Visit my GitHub organization: **Code Finery Productions**
 - 💬 Ask me about: Secure coding, application development, and open-source management.
 - 📧 **Email Me:** [code.keshav.1947@gmil.com](mailto:code.keshav.1947@gmil.com)
