@@ -43,4 +43,4 @@ I utilize my hacking skills strictly for defensive purposes, including:
 ### 🤝 Connect with Me
 
 - 💬 Ask me about: Secure coding, application development, and open-source management.
-- 📧 **Email Me:** [code.keshav.1947@gmil.com](mailto:code.keshav.1947@gmil.com)
+- 📧 **Email Me:** [code.keshav.1947@gmail.com](mailto:code.keshav.1947@gmail.com)
